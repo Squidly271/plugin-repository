@@ -13,6 +13,7 @@ Runs zfs rewrite on the files in a ZFS pool or dataset from the Unraid GUI.  Use
 </Description>
 <Date>2026-12-18</Date>
 <Support>https://github.com/Squidly271/zfs.rewrite/issues</Support>
+<ReadMe>https://github.com/Squidly271/zfs.rewrite/blob/main/README.md</ReadMe>
 <ExtraSearchTerms>zfs rewrite rebalance compression recordsize raidz expansion</ExtraSearchTerms>
 <IconFA>refresh</IconFA>
 <DonateImg>https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif</DonateImg>
