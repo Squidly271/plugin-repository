@@ -17,4 +17,5 @@ Runs zfs rewrite on the files in a ZFS pool or dataset from the Unraid GUI.  Use
 <IconFA>refresh</IconFA>
 <DonateImg>https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif</DonateImg>
 <DonateLink>https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=7M7CBCVU732XG</DonateLink>
+<Screenshot>https://github.com/Squidly271/plugin-repository/raw/master/zfs.rewrite.png</Screenshot>
 </Containers>
