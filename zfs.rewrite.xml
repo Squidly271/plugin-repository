@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Containers>
+<Plugin>True</Plugin>
+<PluginURL>https://raw.githubusercontent.com/Squidly271/zfs.rewrite/main/plugins/zfs.rewrite.plg</PluginURL>
+<PluginAuthor>Andrew Zawadzki</PluginAuthor>
+<Beta>False</Beta>
+<Category>Tools:System</Category>
+<Name>ZFS Rewrite</Name>
+<MinVer>7.0.0</MinVer>
+<multiLanguage>true</multiLanguage>
+<Description>
+Runs zfs rewrite on the files in a ZFS pool or dataset from the Unraid GUI.  Use it after changing compression or other dataset settings that only apply to new writes, or after expanding a pool to recover wasted space.  Shows progress, errors and the change in free space while it runs, and can resume an unfinished run when the array starts
+</Description>
+<Date>2026-12-18</Date>
+<Support>https://github.com/Squidly271/zfs.rewrite/issues</Support>
+<ExtraSearchTerms>zfs rewrite rebalance compression recordsize raidz expansion</ExtraSearchTerms>
+<IconFA>refresh</IconFA>
+<DonateImg>https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif</DonateImg>
+<DonateLink>https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=7M7CBCVU732XG</DonateLink>
+</Containers>
